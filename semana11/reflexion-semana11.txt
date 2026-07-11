@@ -1,0 +1,8 @@
+Una plataforma tecnológica que promueve la participación ciudadana necesita una base de datos para almacenar de forma ordenada las causas, apoyos y usuarios.
+La autenticación de usuarios es importante para verificar quién está interactuando con la plataforma y proteger las acciones privadas.
+La protección de la información evita que datos sensibles se usen de forma indebida o se expongan a personas no autorizadas.
+Sin una base de datos, la plataforma no podría llevar trazabilidad ni recuperar información histórica.
+Sin autenticación, cualquiera podría modificar datos o acceder a funciones que deben ser controladas.
+Sin protección adecuada, la comunidad perdería confianza en el sistema y su privacidad estaría en riesgo.
+Los datos personales, las credenciales de acceso y los tokens deben ser tratados con cuidado en todo momento.
+De este modo, la plataforma resulta segura, confiable y útil para fomentar la participación responsable.
